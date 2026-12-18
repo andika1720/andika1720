@@ -1,7 +1,7 @@
 <h1 align="center"> <samp>&gt; Hi there, I'm <a href="https://github.com/andika1720" target="_blank">Andika Wahyu Saputra</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"> </samp></h1>
 <h3 align="center">A passionate Anything Tech from Indonesia</h3>
 
-<img align="right" alt="Zeta" width="400" src="https://tenor.com/lbAobxztXb5.gif">
+<img align="right" alt="Zeta" width="400" src="https://tenor.com/lbAobxztXb5.gif](https://tenor.com/lbAobxztXb5.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=andika1720&label=Profile%20views&color=0e75b6&style=flat" alt="andika1720" /> </p>
 
